@@ -4932,7 +4932,7 @@
     "author": "Brandon Sanderson",
     "description": "The Fires of December needed a fiery review. Tune in for our impromptu State of the Sanderson!",
     "id": 422,
-    "seriesId": 11,
+    "seriesId": 1,
     "title": "The Fires of December",
     "image": "fod.png",
     "appleLink": "https://podcasts.apple.com/us/podcast/422-the-fires-of-december-by-brandon-sanderson/id1489097985?i=1000794050925",
@@ -4984,5 +4984,40 @@
     "spotifyLink": "https://open.spotify.com/episode/6jVaWfLzKciHGsrLiaUoF8?si=dknvNGZoS9-yHMweAtnO_Q&utm_source=copy-link",
     "googleLink": "",
     "youtubeId": "6zcvcTKDvvk"
+  },
+    "427": {
+    "author": "Fantology",
+    "description": "Red Rising has a promising movie deal! Who do we want to see playing the characters and what do we expect from the film",
+    "id": 427,
+    "seriesId": 11,
+    "title": "Red Rising Fancasting",
+    "image": "rr-fancasting.png",
+    "appleLink": "https://podcasts.apple.com/us/podcast/427-red-rising-fancasting/id1489097985?i=1000803129412",
+    "spotifyLink": "https://open.spotify.com/episode/0dc5WZmpbU8D7jlYlbb96W?si=79fd39f15ded4eb7",
+    "googleLink": "",
+    "youtubeId": "CARdTpa7reY"
+  },
+    "428": {
+    "author": "John Green",
+    "description": "Ben and Josh review the hot new YouTube sensation Hollywood, Ending by John Green.",
+    "id": 428,
+    "title": "Hollywood, Ending",
+    "image": "hending.png",
+    "appleLink": "https://podcasts.apple.com/us/podcast/428-hollywood-ending-by-john-green/id1489097985?i=1000804394133",
+    "spotifyLink": "https://open.spotify.com/episode/4gwC9tKZbREZrpAOETOWAp?si=bb90a445bdb8452b",
+    "googleLink": "",
+    "youtubeId": "GSkSaUNwUp0"
+  },
+    "429": {
+    "author": "Fantology",
+    "description": "Play along at home as we try to guess which fantasy and science fiction book have the best reviews!",
+    "id": 429,
+    "seriesId": 11,
+    "title": "Higher or Lower: Ratings Game",
+    "image": "high-low.png",
+    "appleLink": "https://podcasts.apple.com/us/podcast/429-higher-or-lower-guess-the-rating/id1489097985?i=1000805708117",
+    "spotifyLink": "https://open.spotify.com/episode/1Amws4GIV1BUDGQ7bSu52L?si=UwTkryNlQX2PbQvjpm4eAQ&utm_source=copy-link&sci=spotify%3Acard-config%3A5cnpjbyW7Sfc6poMhpUg7I",
+    "googleLink": "",
+    "youtubeId": "eEiIu_EQMa8"
   }
 }
